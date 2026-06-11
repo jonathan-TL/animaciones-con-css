@@ -1,0 +1,38 @@
+.mosaico-wrap {
+    width: 1000px;
+    height: 1000px;
+    position: relative;
+    background: url(dev.jpg) center/cover;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.titulo {
+    width: 25%;
+    height: 25%;
+    background: #222;
+    transition: opacity 0.4s ease;
+    border: 1px solid #333;
+    box-sizing: border-box;
+}
+
+.mosaico-wrap:hover .titulo{
+    opacity: 0;
+}
+
+.titulo:nth-child(ever) {
+    transition-delay: 0.1s;
+}
+
+.titulo:nth-child(3n) {
+    transition-delay: 0.2s;
+}
+
+.titulo:nth-child(5n) {
+    transition-delay: 0.3s;
+}
+
+.titulo:nth-child(7n) {
+    transition-delay: 0.4s;
+}
